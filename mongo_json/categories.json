@@ -1,0 +1,20 @@
+{ "_id": 1, "name": "Electronics", "description": "Devices and gadgets" }
+{ "_id": 2, "name": "Clothing", "description": "Apparel and accessories" }
+{ "_id": 3, "name": "Home & Kitchen", "description": "Household and kitchen items" }
+{ "_id": 4, "name": "Books", "description": "Printed and digital books" }
+{ "_id": 5, "name": "Toys & Games", "description": "Toys, board games, and puzzles" }
+{ "_id": 6, "name": "Sports", "description": "Sports equipment and apparel" }
+{ "_id": 7, "name": "Beauty", "description": "Cosmetics and skincare products" }
+{ "_id": 8, "name": "Automotive", "description": "Car accessories and tools" }
+{ "_id": 9, "name": "Health", "description": "Health and wellness products" }
+{ "_id": 10, "name": "Garden", "description": "Garden and outdoor equipment" }
+{ "_id": 11, "name": "Pet Supplies", "description": "Food, toys, and accessories for pets" }
+{ "_id": 12, "name": "Office Supplies", "description": "Stationery and office equipment" }
+{ "_id": 13, "name": "Jewelry", "description": "Rings, necklaces, and bracelets" }
+{ "_id": 14, "name": "Footwear", "description": "Shoes and sandals" }
+{ "_id": 15, "name": "Music", "description": "Instruments and music accessories" }
+{ "_id": 16, "name": "Movies & TV", "description": "DVDs, Blu-rays, and streaming content" }
+{ "_id": 17, "name": "Software", "description": "Computer software and apps" }
+{ "_id": 18, "name": "Travel", "description": "Luggage, travel accessories, and guides" }
+{ "_id": 19, "name": "Food & Beverages", "description": "Snacks, groceries, and drinks" }
+{ "_id": 20, "name": "Arts & Crafts", "description": "Art supplies and craft kits" }
